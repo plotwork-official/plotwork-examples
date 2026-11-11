@@ -55,6 +55,7 @@ jobs:
           fetch-depth: ${{ inputs.changed-only && 0 || 1 }}
       - uses: plotwork-official/plotwork-action@62c17dfd42c3e67e29de0f6d0adbad6b4831136a # v1.9.0
         with:
+          report-drift: true
           command: generate
           working-directory: ${{ inputs.working-directory }}
           config: ${{ inputs.config }}
