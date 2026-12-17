@@ -48,7 +48,7 @@ jobs:
           persist-credentials: false
           fetch-depth: ${{ inputs.changed-only && 0 || 1 }}
       - id: plotwork
-        uses: plotwork-official/plotwork-action@62c17dfd42c3e67e29de0f6d0adbad6b4831136a # v1.9.0
+        uses: plotwork-official/plotwork-action@b052c9b866c0828c5d3d6d21c6c485b2a3a255d5 # v1.10.0
         with:
           command: generate
           working-directory: ${{ inputs.working-directory }}
